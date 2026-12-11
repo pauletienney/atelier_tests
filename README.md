@@ -130,9 +130,9 @@ Ne doit afficher aucune erreur.
 ```
 lib/
   fonctions.js          les fonctions à tester
-  exercice-1.spec.js    les tests de l'exercice 1
-  exercice-2.spec.js    les tests de l'exercice 2
-  exercice-3.spec.js    les tests de l'exercice 3
+  simple-demo.spec.js   démo minimaliste : une fonction et son test dans un seul fichier
+  exercice-1.spec.js    exercice 1 : corriger estCodeInsee (énoncé en tête du fichier)
+  exercice-2.spec.js    exercice 2 : sécuriser getBalAddressVersion (énoncé en tête du fichier)
 ```
 
 Comme dans ban-plateforme, les tests sont rangés à côté du code et se terminent par `.spec.js`.
